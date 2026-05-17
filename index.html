@@ -1,0 +1,32 @@
+<!-- Updated Contact Form Section -->
+<form class="space-y-4 bg-white p-8 rounded-2xl border border-slate-100 shadow-xl" action="https://api.web3forms.com/submit" method="POST">
+    
+    <!-- YOUR ACCESS KEY GOES HERE -->
+    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+    <!-- Optional: Redirects user to a custom page or simply stays on page -->
+    <input type="hidden" name="subject" value="New Enterprise Lead from Portfolio">
+    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+    <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Name / Title</label>
+        <input type="text" name="name" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="e.g., Director of Product Operations">
+    </div>
+    <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Company Website</label>
+        <input type="url" name="website" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="https://mycompany.com">
+    </div>
+    <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Current Primary Challenge</label>
+        <select name="challenge" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm text-slate-600">
+            <option>Adobe Analytics to CJA Migration</option>
+            <option>GA to GA4 Tagging Remediation</option>
+            <option>Data Layer Architecture / CDP Pipeline Setup</option>
+            <option>Behavioral Segmentation & Funnel Analysis</option>
+        </select>
+    </div>
+    <div>
+        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Project Details & Stack</label>
+        <textarea name="message" rows="4" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="Mention your tech stack (e.g., Tealium, Segment, AEP, Mixpanel) and timelines..."></textarea>
+    </div>
+    <button type="submit" class="w-full bg-indigo-600 text-white font-semibold py-3 rounded-xl hover:bg-indigo-700 transition shadow-lg shadow-indigo-600/20">Request Technical Scoping Call</button>
+</form>
