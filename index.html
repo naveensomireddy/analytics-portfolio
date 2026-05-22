@@ -1,32 +1,150 @@
-<!-- Updated Contact Form Section -->
-<form class="space-y-4 bg-white p-8 rounded-2xl border border-slate-100 shadow-xl" action="https://api.web3forms.com/submit" method="POST">
-    
-    <!-- YOUR ACCESS KEY GOES HERE -->
-    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-    <!-- Optional: Redirects user to a custom page or simply stays on page -->
-    <input type="hidden" name="subject" value="New Enterprise Lead from Portfolio">
-    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Analytics Architect | Clickstream, Migrations & CDPs</title>
+    <!-- Tailwind CSS Script - THIS IS WHAT LOADS THE STYLES & COLORS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased scroll-smooth">
 
-    <div>
-        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Name / Title</label>
-        <input type="text" name="name" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="e.g., Director of Product Operations">
-    </div>
-    <div>
-        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Company Website</label>
-        <input type="url" name="website" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="https://mycompany.com">
-    </div>
-    <div>
-        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Current Primary Challenge</label>
-        <select name="challenge" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm text-slate-600">
-            <option>Adobe Analytics to CJA Migration</option>
-            <option>GA to GA4 Tagging Remediation</option>
-            <option>Data Layer Architecture / CDP Pipeline Setup</option>
-            <option>Behavioral Segmentation & Funnel Analysis</option>
-        </select>
-    </div>
-    <div>
-        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Project Details & Stack</label>
-        <textarea name="message" rows="4" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="Mention your tech stack (e.g., Tealium, Segment, AEP, Mixpanel) and timelines..."></textarea>
-    </div>
-    <button type="submit" class="w-full bg-indigo-600 text-white font-semibold py-3 rounded-xl hover:bg-indigo-700 transition shadow-lg shadow-indigo-600/20">Request Technical Scoping Call</button>
-</form>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight text-indigo-600">ClickstreamOps</a>
+            <div class="space-x-6 text-sm font-medium text-slate-600">
+                <a href="#services" class="hover:text-indigo-600 transition">Expertise</a>
+                <a href="#work" class="hover:text-indigo-600 transition">Case Studies</a>
+                <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Schedule a Briefing</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-20 px-4 max-w-5xl mx-auto text-center">
+        <span class="text-indigo-600 font-semibold tracking-wide uppercase text-sm bg-indigo-50 px-3 py-1 rounded-full">Accepting Enterprise Consulting Projects</span>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 mt-4 mb-6">
+            Clean clickstream data at the root. <br><span class="text-indigo-600">Actionable behavioral insights</span> at the top.
+        </h1>
+        <p class="text-lg text-slate-600 mb-8 max-w-3xl mx-auto">
+            I am an Analytics Architect specializing in <strong>clickstream tracking implementation, complex platform migrations (AA → CJA, GA4)</strong>, and designing robust Data Layers to fuel your CDP for advanced funnel analysis and customer segmentation.
+        </p>
+        <div class="flex justify-center gap-4">
+            <a href="#contact" class="bg-slate-900 text-white font-medium px-6 py-3 rounded-xl hover:bg-slate-800 transition shadow-lg shadow-slate-900/10">Scope Your Migration</a>
+            <a href="#services" class="bg-white border border-slate-200 text-slate-700 font-medium px-6 py-3 rounded-xl hover:bg-slate-50 transition">Core Capabilities</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white border-y border-slate-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight">Core Capabilities</h2>
+                <p class="text-slate-500 mt-2">Architecting data collection pipelines that bridge the gap between engineering, product, and marketing.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50 hover:shadow-xl hover:scale-[1.02] transition duration-300">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-xl mb-4">🔄</div>
+                    <h3 class="text-xl font-bold mb-2">Analytics Migrations</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Transition smoothly without data gaps. I specialize in enterprise migrations from <strong>Adobe Analytics to Customer Journey Analytics (CJA)</strong> and legacy Google Analytics to <strong>GA4</strong>.</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50 hover:shadow-xl hover:scale-[1.02] transition duration-300">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-xl mb-4">🛠️</div>
+                    <h3 class="text-xl font-bold mb-2">Data Layer & CDP Strategy</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Stop relying on flaky client-side tagging. I design unified event-driven <strong>Data Layers</strong> to capture rich raw clickstream data, establishing a seamless foundation to feed your <strong>CDP</strong>.</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-slate-100 bg-slate-50 hover:shadow-xl hover:scale-[1.02] transition duration-300">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-xl mb-4">🌪️</div>
+                    <h3 class="text-xl font-bold mb-2">Behavioral Funnels & Cohorts</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">With clean tracking established, I build advanced user behavior funnels, drop-off matrices, and deep multi-dimensional customer segmentations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="work" class="py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold tracking-tight">Enterprise Success Stories</h2>
+            <p class="text-slate-500 mt-2">How clean tracking implementation translates to immediate business clarity.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="group bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition">
+                <div class="h-48 bg-slate-900 flex flex-col items-center justify-center p-6 text-center text-white group-hover:bg-indigo-950 transition">
+                    <span class="text-indigo-400 font-mono text-xs">[ Adobe Analytics • CJA • Event Mapping ]</span>
+                    <p class="text-xl font-bold mt-2">Adobe Analytics to CJA Enterprise Migration</p>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-indigo-600 uppercase tracking-wider">Migration & Architecture</span>
+                    <h3 class="text-lg font-bold mt-1 mb-2">Unifying Cross-Channel Journeys in Customer Journey Analytics</h3>
+                    <p class="text-slate-600 text-sm mb-4">Successfully migrated a complex global tracking schema from traditional AA variables into CJA's experience data model (XDM).</p>
+                </div>
+            </div>
+            <div class="group bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition">
+                <div class="h-48 bg-slate-900 flex flex-col items-center justify-center p-6 text-center text-white group-hover:bg-indigo-950 transition">
+                    <span class="text-indigo-400 font-mono text-xs">[ Data Layer • CDP Integration • SQL ]</span>
+                    <p class="text-xl font-bold mt-2">Clickstream Data Layer Architecture</p>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-indigo-600 uppercase tracking-wider">CDP Tracking Implementation</span>
+                    <h3 class="text-lg font-bold mt-1 mb-2">Powering a CDP with Raw Behavioral Event Streams</h3>
+                    <p class="text-slate-600 text-sm mb-4">Architected a rock-solid, event-driven Data Layer specification that unified tracking across web and mobile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Stature Banner -->
+    <section class="py-16 bg-slate-900 text-white border-y border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-indigo-400 mb-2">The Philosophy</h3>
+            <p class="text-xl md:text-2xl font-light text-slate-300 italic max-w-3xl mx-auto">
+                "Garbage in, garbage out. High-impact optimization, cohort segmentation, and predictive LTV are only possible if your foundational clickstream architecture is completely bulletproof."
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section with Live Pipeline Backend -->
+    <section id="contact" class="py-20 max-w-xl mx-auto px-4">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold tracking-tight">Scope Your Analytics Project</h2>
+            <p class="text-slate-500 mt-2">Whether you need to design an enterprise Data Layer spec or migrate to CJA/GA4 seamlessly, let's schedule a technical discovery call.</p>
+        </div>
+        <form class="space-y-4 bg-white p-8 rounded-2xl border border-slate-100 shadow-xl" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="de4877cd-c51d-4bd6-ab03-195e69033de4">
+            <input type="hidden" name="subject" value="New Enterprise Lead from Portfolio">
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+            <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Name / Title</label>
+                <input type="text" name="name" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="e.g., Director of Product Operations">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Company Website</label>
+                <input type="url" name="website" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="https://mycompany.com">
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Current Primary Challenge</label>
+                <select name="challenge" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm text-slate-600">
+                    <option>Adobe Analytics to CJA Migration</option>
+                    <option>GA to GA4 Tagging Remediation</option>
+                    <option>Data Layer Architecture / CDP Pipeline Setup</option>
+                    <option>Behavioral Segmentation & Funnel Analysis</option>
+                </select>
+            </div>
+            <div>
+                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1">Project Details & Stack</label>
+                <textarea name="message" rows="4" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 text-sm" placeholder="Mention your tech stack (e.g., Tealium, Segment, AEP, Mixpanel) and timelines..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-indigo-600 text-white font-semibold py-3 rounded-xl hover:bg-indigo-700 transition shadow-lg shadow-indigo-600/20">Request Technical Scoping Call</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-xs text-slate-400 border-t border-slate-100">
+        &copy; 2026 Enterprise Analytics Consulting. All rights reserved.
+    </footer>
+
+</body>
+</html>
